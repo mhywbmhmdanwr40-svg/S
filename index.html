@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>محرر نماذج الإجازة المرضية</title>
+  <style>
+    :root{
+      --bg:#f6f8f7;
+      --card:#ffffff;
+      --accent:#15803d; /* green */
+      --muted:#6b7280;
+      --panel:#f1f5f4;
+      --shadow: 0 6px 18px rgba(15,23,42,0.06);
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a;line-height:1.5}
+    header{background:linear-gradient(90deg,#e6f4ea, #ecfdf5);border-bottom:1px solid #e6eee9;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    header h1{margin:0;font-size:18px;color:var(--accent)}
+    nav a{margin-left:12px;text-decoration:none;color:var(--accent);font-weight:600}
+    .container{max-width:1100px;margin:26px auto;padding:0 16px}
+    .hero{display:flex;gap:20px;align-items:center}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:var(--shadow)}
+    .left{flex:1}
+    .right{width:360px}
+    h2{margin:0 0 8px 0}
+    p.lead{color:var(--muted);margin:0 0 14px 0}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:700}
+    .features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px}
+    .feature{background:var(--panel);padding:12px;border-radius:8px}
+    footer{max-width:1100px;margin:24px auto;padding:12px 16px;color:var(--muted);font-size:13px}
+    @media(max-width:880px){.hero{flex-direction:column}.right{width:100%}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>محرر نماذج الإجازة المرضية</h1>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="editor.html">الاداة</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <div class="left card">
+        <h2>حوّل نموذج إجازة مرضية إلى قالب قابل للتعبئة بسهولة</h2>
+        <p class="lead">ارفع صورة التقرير، ضع الحقول القابلة للتحرير، واحفظ النسخة النهائية كصورة للطباعة أو المشاركة. مصمم بألوان خضراء و رمادية للظهور الطبي الاحترافي.</p>
+        <a class="btn" href="editor.html">اذهب إلى الأداة</a>
+
+        <div class="features">
+          <div class="feature">
+            <strong>تخصيص الحقول</strong>
+            <div class="muted">أنشئ حقولًا للاسم، التاريخ، رقم الهوية، وغيرها.</div>
+          </div>
+          <div class="feature">
+            <strong>سهل الاستخدام</strong>
+            <div class="muted">سحب الحقول، تعديل النص، وضبط الحجم محليًا في المتصفح.</div>
+          </div>
+          <div class="feature">
+            <strong>حفظ القوالب</strong>
+            <div class="muted">احفظ توزيع الحقول كقالب JSON لإعادة الاستخدام.</div>
+          </div>
+          <div class="feature">
+            <strong>تصدير كصورة</strong>
+            <div class="muted">حفظ النتيجة بصيغة PNG عالية الجودة.</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="right">
+        <div class="card">
+          <h3>سهل، آمن، ومحلي</h3>
+          <p class="lead">التطبيق يعمل بالكامل في متصفحك — لا تُرفع بياناتك إلى خوادم خارجية.</p>
+          <p style="margin-top:12px"><a class="btn" href="editor.html">ابدأ الآن</a></p>
+        </div>
+      </aside>
+    </div>
+
+    <section id="contact" style="margin-top:18px">
+      <div class="card">
+        <h3>تواصل معي</h3>
+        <p class="muted">محمد — يمكنك رفع القالب بعد التعديل على GitHub Pages. سأرشدك خطوة بخطوة.</p>
+        <p style="margin-top:8px">البريد: mhywbmhmdanwr40@hotmail.com</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© جميع الحقوق محفوظة — محرر نماذج الإجازة المرضية</footer>
+</body>
+</html>
